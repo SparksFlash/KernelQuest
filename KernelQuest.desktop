@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=KernelQuest
+GenericName=OS Learning & Simulator
+Comment=Interactive Terminal OS Learning & Simulation System
+Exec=konsole --noclose -e /home/sourav/.pyenv/shims/python "/run/media/sourav/data/OS project/OS Sessional/novos/main.py"
+Icon=utilities-terminal
+Terminal=false
+StartupNotify=true
+Categories=Education;Science;
+Keywords=OS;Linux;Scheduler;Memory;Filesystem;Kernel;Learning;
